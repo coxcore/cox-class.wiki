@@ -308,6 +308,41 @@ var instance = new CustomClass();
 ## 그 외 Method
 
 
+### cox.each
+
+배열을 순회하며 Callback 함수를 호출한다. 
+
+```javascript
+
+var arr = ['a', 'b', 'c'];
+var callback = function(value, index, param) {
+	console.log(value, index, param);
+}; 
+
+cox.each(arr, callback, 'extra parameter');
+
+// a, 0, 'extra parameter'
+// b, 1, 'extra parameter'
+// c, 2, 'extra parameter'
+
+```
+
+`return` 값이 있는 경우는 해당 값을 반환하고 순회를 중단한다.
+ 
+```javascript
+
+var arr = ['a', 'b', 'c'];
+var search = function(value, index, param) {
+	if (value === param) {
+		return index;
+	}
+}; 
+
+console.log( cox.each(arr, search, 'b') ); // 1
+
+```
+
+
 ### cox.isArray
 
 `Array.isArray`를 사용할 수 없는 경우는 `typeof`가 `array`인지를 체크한다.
@@ -338,6 +373,21 @@ console.log( cox.isFunction(fnc2) ); // true
 ```
 
 
+### cox.isString
+
+`typeof`가 `string`인지를 체크한다.
+
+```javascript
+
+var str1 = 'test';
+var str2 = {};
+
+console.log( cox.isString(str1) ); // true
+console.log( cox.isString(str2) ); // false
+
+```
+
+
 ### cox.isNull
 
 `typeof`가 `null` 혹은 `undefined` 인지를 체크한다.
@@ -353,6 +403,23 @@ console.log( cox.isNull(val1) ); // false
 console.log( cox.isNull(val2) ); // false
 console.log( cox.isNull(val3) ); // true
 console.log( cox.isNull(val4) ); // true
+
+```
+
+
+### cox.isObject
+
+`typeof`가 `object` 인지를 체크하지만, `null`, `Array`는 `false` 처리된다. 
+
+```javascript
+
+var val1 = {};
+var val2 = [];
+var val3 = null;
+
+console.log( cox.isObject(val1) ); // true
+console.log( cox.isObject(val2) ); // false
+console.log( cox.isObject(val3) ); // false
 
 ```
 
