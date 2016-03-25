@@ -76,7 +76,7 @@ cox.defineModule('path.moduleName', {
 
 #### Module 사용
 
-`cox.module`를 사용하여 정의한 Module을 반환한다.
+정의한 Module은 `cox.module`를 사용하여 반환한다.
 최초 반환 시점에 Module 생성 함수를 실행하여 Module을 생성하고, 이후에는 생성된 Module을 재사용한다.
 
 ```javascript
