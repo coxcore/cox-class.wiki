@@ -1,5 +1,7 @@
 # cox.module.js
 >COXCORE Module Manager
+>
+>Class와 Module을 관리하고 의존성 처리를 해주는 Library
 
 ## cox.define
 
