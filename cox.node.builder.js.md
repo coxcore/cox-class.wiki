@@ -1,6 +1,4 @@
-# cox.node.builder.js
->COXCORE Module Builder
->
+# COXCORE Module Builder
 >사용한 Class와 Module만 골라서 의존성에 맞게 병합하여 새로운 파일로 만들어주는 Node Module
 
 ## build.js
