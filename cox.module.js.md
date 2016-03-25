@@ -1,11 +1,11 @@
-# cox.module.js
->COXCORE Module Manager
->
+# COXCORE Module Manager
+
 >Class와 Module을 관리하고 의존성 처리를 해주는 확장 기능을 추가한다.
+
 
 ## cox.define
 
-### Module 생성 함수 정의
+#### Module 생성 함수 정의
 
 `cox.define`에 Module 이름과 Module을 생성하는 함수를 파라미터로 전달한다.
 
@@ -25,7 +25,7 @@ cox.define('path.moduleName', function(ns) {
 ```
 
 
-### 즉시 실행 함수 처리
+#### 즉시 실행 함수 처리
 
 `cox.define`에 함수만 전달하면, 즉시 실행 함수로 처리한다.
 
@@ -55,7 +55,7 @@ cox.define(function(ns) {
 
 ## cox.defineModule
 
-### Module 정의
+#### Module 정의
 
 `cox.defineModule`에 Module 이름과 Module을 파라미터로 전달한다.
 `cox.define`과의 차이점은 Module 생성 함수가 아닌 Module을 직접 전달한다.
@@ -74,7 +74,7 @@ cox.defineModule('path.moduleName', {
 
 ## cox.module
 
-### Module 사용
+#### Module 사용
 
 `cox.module`를 사용하여 정의한 Module을 반환한다.
 최초 반환 시점에 Module 생성 함수를 실행하여 Module을 생성하고, 이후에는 생성된 Module을 재사용한다.
@@ -87,7 +87,7 @@ var moduleName = cox.module('path.moduleName');
 ```
 
 
-### Module 의존성 처리 
+#### Module 의존성 처리 
 
 Module은 선언 순서와 상관 없이 참조할 수 있다.
 
@@ -125,7 +125,7 @@ customModule.printName(); // 'testModule'
 
 ## Class 선언
 
-### cox.define으로 Class 선언
+#### cox.define으로 Class 선언
 
 `cox.define`으로 설정하는 Module이 `constructor` 속성을 가지고 있으면 Class로 처리된다. 
 
@@ -147,7 +147,7 @@ cox.define('path.ClassName', function(ns) {
 
 
 
-### cox.module로 Class 사용
+#### cox.module로 Class 사용
 
 ```javascript
 
