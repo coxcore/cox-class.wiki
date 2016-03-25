@@ -4,7 +4,7 @@
 
 ## cox.createClass
 
-### Class 생성
+#### Class 생성
 
 `cox.createClass` 메서드에 `prototype`으로 사용할 객체를 전달하여 Class를 생성한다.
 
@@ -18,7 +18,7 @@ var CustomClass = cox.createClass({
 ```
 
 
-### 생성자 함수 정의
+#### 생성자 함수 정의
 
 생성자 함수는 `constructor` 속성으로 정의할 수 있다. 생성자 함수의 이름을 설정하면 상속구조 파악에 도움이 된다.
 
@@ -36,7 +36,7 @@ var CustomClass = cox.createClass({
 ```
 
 
-### Property 및 Method 정의
+#### Property 및 Method 정의
 
 ```javascript
 
@@ -56,7 +56,7 @@ var CustomClass = cox.createClass({
 
 ```
 
-### Static Property 및 Method 정의
+#### Static Property 및 Method 정의
 
 `__static` 속성에서 static 요소들을 object로 참조한다.
 
@@ -93,7 +93,7 @@ CustomClass.staticMethod();
 
 ## Extends Class
 
-### 상속
+#### 상속
 
 `__extends` 속성으로 상속할 Class를 참조한다.
 
@@ -174,7 +174,7 @@ console.log(insC.val); // 'ccc';
 ```
 
 
-### Sub Class에서 Super Class의 생성자 함수 호출
+#### Sub Class에서 Super Class의 생성자 함수 호출
 
 기본적으로는 Sub Class의 생성자 함수가 호출되기 전에 Super Class의 생성자 함수가 자동으로 호출되지만, 임의로 Super Class의 생성자 함수를 호출하려면 Sub Class의 생성자 함수에서 `this.__super()` 형태로 한번만 호출한다.
 
@@ -203,7 +203,7 @@ var SubClass = cox.createClass({
 ```
 
 
-### Override Method
+#### Override Method
 
 Method를 override 한 경우 Sub Class에서 Super Class의 method는 해당 메서드에서 `this.__origin('SuperClassMethod')` 형태로 호출할 수 있다. 
 
@@ -238,7 +238,7 @@ var SubClass = cox.createClass({
 ```
 
 
-### Prototype Chain 사용 선택
+#### Prototype Chain 사용 선택
 
 `cox.class`의 기본값은 prototype chain 을 사용하지 않는다.
 하지만 Class를 상속할 때 prototype chain 사용 여부를 사용자가 선택할 수 있다.
@@ -309,7 +309,7 @@ var instance = new CustomClass();
 ## 그 외 Method
 
 
-### cox.each
+#### cox.each
 
 배열을 순회하며 Callback 함수를 호출한다. 
 
@@ -344,7 +344,7 @@ console.log( cox.each(arr, search, 'b') ); // 1
 ```
 
 
-### cox.isArray
+#### cox.isArray
 
 `Array.isArray`를 사용할 수 없는 경우는 `typeof`가 `array`인지를 체크한다.
 
@@ -359,7 +359,7 @@ console.log( cox.isArray(obj2) ); // true
 ```
 
 
-### cox.isFunction
+#### cox.isFunction
 
 `typeof`가 `function`인지를 체크한다.
 
@@ -374,7 +374,7 @@ console.log( cox.isFunction(fnc2) ); // true
 ```
 
 
-### cox.isString
+#### cox.isString
 
 `typeof`가 `string`인지를 체크한다.
 
@@ -389,7 +389,7 @@ console.log( cox.isString(str2) ); // false
 ```
 
 
-### cox.isNull
+#### cox.isNull
 
 `typeof`가 `null` 혹은 `undefined` 인지를 체크한다.
 
@@ -408,7 +408,7 @@ console.log( cox.isNull(val4) ); // true
 ```
 
 
-### cox.isObject
+#### cox.isObject
 
 `typeof`가 `object` 인지를 체크하지만, `null`, `Array`는 `false` 처리된다. 
 
@@ -425,7 +425,7 @@ console.log( cox.isObject(val3) ); // false
 ```
 
 
-### cox.proxy
+#### cox.proxy
 
 `Function.prototype.bind`를 사용할 수 없는 경우, `apply`로 동일한 기능을 구현한 함수를 반환한다.
 
@@ -445,7 +445,7 @@ proxyFnc(); // true
 ```
 
 
-### cox.createObject
+#### cox.createObject
 
 `Object.create`를 사용할 수 없는 경우는 동일한 기능을 구현한 함수를 반환한다.
 
@@ -459,7 +459,7 @@ console.log(obj2.__proto__ === obj1);
 ```
 
 
-### cox.isInstance
+#### cox.isInstance
 
 Class 상속에서 prototype chain을 사용하지 않는 경우 `instanceof`를 대체한다.
 
