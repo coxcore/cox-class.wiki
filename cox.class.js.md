@@ -1,5 +1,7 @@
 # cox.class.js
 >COXCORE Class Library
+>
+>객체 생성, 상속 등의 기능을 Class 처럼 할 수 있도록 구현해주는 기능과, 객체를 관리할 때 유용한 Util 함수를 제공한다. 
 
 ## cox.createClass
 
