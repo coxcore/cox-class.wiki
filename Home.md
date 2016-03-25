@@ -1,3 +1,3 @@
-- cox.builder.js
+- cox.node.builder.js
 - cox.class.js
 - cox.module.js
