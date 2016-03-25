@@ -3,7 +3,7 @@
 
 ## build.js
 
-### 실행
+#### 실행
 
 저장소 `root` 경로에 있는 `build.js` 에서 옵션을 설정한 후 해당 Module을 node에서 실행한다.
 
@@ -13,7 +13,7 @@
 $ node build
 ```
 
-### Options
+#### Options
 
 공통으로 적용되는 옵션은 `config` 메서드를 이용하고, 개별적으로 적용하는 옵션은 `build` 메서드에 따로 전달한다.
 
@@ -71,7 +71,7 @@ $ node build
 
 ``` 
 
-### Build
+#### Build
 
 `build`는 여러번 처리할 수 있다.
 
@@ -150,7 +150,7 @@ $ node build
 단, 파일이 추가되거나 삭제되는 경우는 임시 JS 파일을 갱신하기 위해 Build를 해야 한다.
 
 
-### 개발용 임시 JS 예시
+#### 개발용 임시 JS 예시
 
 ```javascript
 document.write('<script src="./js/lib/cox.module.js"></script>');
@@ -164,11 +164,11 @@ document.write('<script src="./js/lib/app/index.js"></script>');
 ## Task Runner에 적용
 
 
-### Grunt
+#### Grunt
 
 준비중
 
 
-### Gulp
+#### Gulp
 
 준비중
