@@ -234,3 +234,8 @@ Module의 의존성은 관리해주는 것이 Module별로 분리하여 제작�
 - Module은 서로 참조하지 않는다.(Module 순환 참조 금지 내용을 참고)
 - 의존 Module은 가급적이면 Module 상단에 선언한다.
 - Module의 변수명은 path를 제외한 Module명과 동일하게 한다. 
+
+
+## License
+
+MIT License
