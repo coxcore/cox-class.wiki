@@ -172,3 +172,8 @@ document.write('<script src="./js/lib/app/index.js"></script>');
 #### Gulp
 
 준비중
+
+
+## License
+
+MIT License
