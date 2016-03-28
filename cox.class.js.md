@@ -91,8 +91,6 @@ CustomClass.staticMethod();
 
 ```
 
-## Extends Class
-
 #### 상속
 
 `__extends` 속성으로 상속할 Class를 참조한다.
@@ -502,3 +500,8 @@ console.log( cox.isInstance(instance, SubClass) ); // true
 - `private` 요소는 `_`를 붙여서 정의한다.
 - 다른 Class를 상속하는 경우, 상속한 Class는 Super Class의 `private` 요소에 접근할 수 있다.(`protected`로 간주함)
 - Class 구조는 최초 정의한 형태에서 동적으로 변경하지 않는다. (`prototype` 수정 등)
+
+
+## License
+
+MIT License
